@@ -188,6 +188,11 @@ public class BurgerManager : MonoBehaviour
     // Méthode principale appelée par les boutons
     public void ChoisirIngredient(Ingredient ingredientChoisi)
     {
+        // Bloquer les ingrédients pendant l'introduction
+        if (!isActiveAndEnabled)
+        {
+            return;
+        }
         if (partieTerminee || animationEnCours)
         {
             return;

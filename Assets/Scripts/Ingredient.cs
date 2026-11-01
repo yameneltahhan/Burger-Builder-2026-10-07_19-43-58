@@ -8,27 +8,30 @@ public class Ingredient : MonoBehaviour
 
     private void OnMouseDown()
     {
-        Debug.Log("Ingredient clicked: " + gameObject.name);
-
-        // Rechercher BurgerManager si la référence est vide
+        // Chercher le BurgerManager si nécessaire
         if (burgerManager == null)
         {
-            burgerManager = FindFirstObjectByType<BurgerManager>();
+            burgerManager = FindFirstObjectByType<BurgerManager>(
+                FindObjectsInactive.Exclude
+            );
         }
 
-        // Vérifier que BurgerManager existe
+        // Ne rien faire si le gestionnaire est absent
         if (burgerManager == null)
         {
             Debug.LogWarning("BurgerManager introuvable !");
             return;
         }
 
-        // Ne pas ajouter d'ingrédients si le jeu est terminé
+        // Bloquer les clics pendant l'introduction
+        // et lorsque BurgerManager est désactivé
         if (!burgerManager.isActiveAndEnabled)
         {
             return;
         }
 
+        // Ajouter l'ingrédient uniquement pendant le jeu
+        Debug.Log("Ingredient clicked: " + gameObject.name);
         burgerManager.AddIngredient(this);
     }
 }
