@@ -458,13 +458,13 @@ MonoBehaviour:
   sonMauvaiseReponse: {fileID: 8300000, guid: ff7c10103758b8d479444a5d886987c9, type: 3}
   sonGameOver: {fileID: 8300000, guid: 56a4bf731ebfd524988cdc062c3541fe, type: 3}
   Pain: {fileID: 8300000, guid: 7754c3eac360a184b8dd85f7778b6569, type: 3}
-  Salade: {fileID: 8300000, guid: 9a405243c60d70246aa5478f3af691e8, type: 3}
+  Salade: {fileID: 8300000, guid: b7795646441309e4f9ec9695a281569e, type: 3}
   Tomate: {fileID: 8300000, guid: 68013a25dfee4314cae4d416d0d80ef5, type: 3}
-  Fromage: {fileID: 8300000, guid: 72ec34c3c59d888448dac56b529027f5, type: 3}
+  Fromage: {fileID: 8300000, guid: 1f207c142c2bafd4bb7ee90f9b82e525, type: 3}
   Viande: {fileID: 8300000, guid: a27e6be12a0dfd8468563dd140890d20, type: 3}
-  poisson: {fileID: 8300000, guid: cd89b1fe5fc2e914496be5fd042181a5, type: 3}
-  Onion: {fileID: 8300000, guid: d764eabbf671b6048ac8bdf03b0dfcf3, type: 3}
-  sauceBurger: {fileID: 8300000, guid: 2a17065f5fa544642869bf62bf0a231e, type: 3}
+  poisson: {fileID: 8300000, guid: db6558bcb33617f45911d7a32df47e28, type: 3}
+  Onion: {fileID: 8300000, guid: 91fcd21a4ba768247a97f2c93eb9990d, type: 3}
+  sauceBurger: {fileID: 8300000, guid: 5a113a7f549d357469ff202dd8ed80e8, type: 3}
 --- !u!82 &142938747
 AudioSource:
   m_ObjectHideFlags: 0

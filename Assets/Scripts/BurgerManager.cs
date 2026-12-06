@@ -25,6 +25,7 @@ public class BurgerManager : MonoBehaviour
     public Ingredient ketchup;
     public Ingredient mayonnaise;
     public Ingredient poisson;
+    
 
     [Header("Commande client")]
     public CommandeClient commandeClient;
